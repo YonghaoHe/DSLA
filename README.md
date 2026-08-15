@@ -1,4 +1,5 @@
 
+
 ## DSLA: Dynamic Smooth Label Assignment for Efficient Anchor-free Object Detection
 This is the official repo archiving the source code of **DSLA**.  
 
@@ -34,7 +35,7 @@ boxes and the gt boxes.
 
 ### How to
 The implementation of DSLA is fully based on [mmdetection](https://github.com/open-mmlab/mmdetection).
-So you need to learn how to play with mmdetection first. Here, we make a full copy of mmdetection source code
+So you need to refer to the official [mmdetection documentation](https://mmdetection.readthedocs.io/en/latest/get_started.html) first. Here, we make a full copy of mmdetection source code
 (version 2.20.0). You do not need to clone the source code of mmdetection individually, but to pay attention to
 some important files:
 * [dsla_head.py](mmdet/models/dense_heads/dsla_head.py) This is the core source file that implements all ideas of DSLA.
